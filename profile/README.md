@@ -3,13 +3,13 @@
 𝚍𝚎𝚏𝚞𝚗 — a LISP programming language word for functions. The name is inspired by Portal 2's music "(defun botsbuildbots () (botsbuildbots)".
 
 > [!NOTE]
-> SourceDEFUN is in a limbo state right now. Check out the [development status](https://github.com/orgs/SourceDEFUN/projects/2/views/1?pane=info&statusUpdateId=386968) for more information.
+> SourceDEFUN is no longer being worked on, and no longer will. Check out the [development status](https://github.com/orgs/SourceDEFUN/projects/2/views/1?pane=info&statusUpdateId=386968) for more information.
 
 -------------------
 
 ## Note to Valve Software
 Hello.
-I suppose you're not happy with me using leaked Source Engine. If that's the case, then i'm sorry, but it had to be done. Before DMCAing this project, i'd like to see you open-source the entirety of Source Engine: just replace proprietary software/libraries with open-source or just remove them so that community can reimplement them back, then ask id Software for GPLv2 license. After all, you're now working on Source 2, so why not make the modders happy? It's been 13 years <!-- oh dear --> since Source SDK 2013 🥺
+I suppose you're not happy with me using leaked Source Engine. If that's the case, then i'm sorry, but it had to be done. Before DMCAing this project, i'd like to see you open-source the entirety of Source Engine: just replace proprietary software/libraries with open-source or just remove them so that community can reimplement them back, ~~then ask id Software for GPLv2 license.~~ just relicense to GPLv2. After all, you're now working on Source 2, so why not make the modders happy? It's been 13 years <!-- oh dear --> since Source SDK 2013 🥺
 
 ## How would Valve open-source the Source though?
 *This was written from my memory and it is likely that something might not be correct.*
@@ -28,13 +28,13 @@ Here's the steps Valve Software has to do to make is possible:
 
 0. Pick an engine branch to open-source. (i'll recommend Source 2013)
 1. Replace proprietary stuff with open-source alternatives
-2. Ask id Software for GPLv2 relicense
+2. Ask id Software for GPLv2 relicense (maybe they don't have to, i'm not sure)
 3. Open-source Hammer (which is not from Quake 2's codebase)
 4. Release the Source Engine Source!
 
 -------------------
 
-It is 21th of December, 2026 and to be fair, Valve Software **did** do something to make Source Engine a bit more possible to open-sourcing. **All SDKs and no engines makes Jack a dull boy.**
+It is 26th of December, 2026 and to be fair, Valve Software **did** do something to make Source Engine a bit more possible to open-sourcing. **All SDKs and no engines makes Jack a dull boy.**
 
 ----------------------
 *Half-Life, the Half-Life logo, the Lambda logo and Source are trademarks and/or registered trademarks of Valve Software. All other trademarks are property of their respective owners.
